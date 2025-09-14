@@ -1,0 +1,20 @@
+[
+    {
+        "id": "PROD001",
+        "name": "Jeringa Desechable",
+        "description": "Jeringa estéril de 5ml",
+        "unitPrice": 1.50
+    },
+    {
+        "id": "PROD002",
+        "name": "Guantes de Látex",
+        "description": "Guantes de látex talla M, caja de 100 unidades",
+        "unitPrice": 12.00
+    },
+    {
+        "id": "PROD003",
+        "name": "Mascarilla Quirúrgica",
+        "description": "Mascarilla de 3 capas, caja de 50 unidades",
+        "unitPrice": 8.75
+    }
+]

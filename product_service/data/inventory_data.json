@@ -1,0 +1,37 @@
+[
+    {
+        "productId": "PROD001",
+        "warehouses": [
+            {
+                "warehouseId": "WH001",
+                "quantity": 1500,
+                "expirationDate": "2026-12-31"
+            },
+            {
+                "warehouseId": "WH002",
+                "quantity": 800,
+                "expirationDate": "2027-06-15"
+            }
+        ]
+    },
+    {
+        "productId": "PROD002",
+        "warehouses": [
+            {
+                "warehouseId": "WH001",
+                "quantity": 500,
+                "expirationDate": "2025-11-01"
+            }
+        ]
+    },
+    {
+        "productId": "PROD003",
+        "warehouses": [
+            {
+                "warehouseId": "WH003",
+                "quantity": 2000,
+                "expirationDate": "2026-03-20"
+            }
+        ]
+    }
+]

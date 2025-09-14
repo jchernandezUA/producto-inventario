@@ -1,0 +1,29 @@
+{
+    "taskDefinition": "Task-app-python:4",
+    "cluster": "Cluster-app-python",
+    "loadBalancers": [
+        {
+            "targetGroupArn": "arn:aws:elasticloadbalancing:us-east-2:012146976167:targetgroup/target-group-1/7da38013f5c931f8",
+            "containerName": "sample-website",
+            "containerPort": 80
+        }
+    ],
+    "desiredCount": 1,
+    "launchType": "FARGATE",
+    "schedulingStrategy": "REPLICA",
+    "deploymentController": {
+        "type": "CODE_DEPLOY"
+    },
+    "networkConfiguration": {
+        "awsvpcConfiguration": {
+            "subnets": [
+                "subnet-0c63ce1ae4dc6569a",
+                "subnet-02b01dffdee0f734b"
+            ],
+            "securityGroups": [
+                "sg-069ec468fb3c635b3"
+            ],
+            "assignPublicIp": "ENABLED"
+        }
+    }
+}
